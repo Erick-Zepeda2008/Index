@@ -45,6 +45,9 @@
                 <li class="nav-item">
                     <a class="nav-link" href="#favoritos">Favoritos</a>
                 </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="Noticias.html">Noticias</a>
+                </li>
             </ul>
         </Div>
 
@@ -109,7 +112,6 @@
             <button class="btn btn-warning"
                     data-bs-toggle="collapse"
                     data-bs-target="#playlist1">
-
                 Ver Playlist
 
             </button>
@@ -145,7 +147,6 @@
 
 <hr>
 
-<!-- FAVORITOS -->
 
 <section id="favoritos" class="container mt-5 mb-5">
 
@@ -154,17 +155,11 @@
     </h1>
 
     <div class="card bg-secondary text-white p-3 mb-3">
-
         <h4>Fly Me To The Moon</h4>
-
         <p>Frank Sinatra</p>
-
         <audio controls class="w-100">
-
             <source src="bootstrap-5.3.8-dist/Canciones/fly.mp3" type="audio/mp3">
-
         </audio>
-
     </div>
 
 </section>
@@ -176,11 +171,8 @@
 </footer>
 
 <script>
-
 if(!localStorage.getItem("bienvenida")){
-
     alert("🎷Welcome to sebs 🎷");
-
     localStorage.setItem("bienvenida", "true");
 }
 
